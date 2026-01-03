@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>Apply Leave</title>
+</head>
+<body>
+
+<div class="topbar">
+<h2>Apply Leave</h2>
+<a href="/dashboard" class="back-btn">Back</a>
+</div>
+
+<div class="page">
+<form method="post">
+<select name="type">
+<option>Paid</option>
+<option>Sick</option>
+<option>Unpaid</option>
+</select>
+<input type="date" name="start">
+<input type="date" name="end">
+<input name="remark" placeholder="Remarks">
+<button>Apply</button>
+</form>
+</div>
+
+</body>
+</html>
